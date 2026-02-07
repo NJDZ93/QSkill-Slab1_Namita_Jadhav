@@ -7,14 +7,32 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependency directories
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build outputs
 dist
 dist-ssr
+.next
+out
+.nuxt
+.vuepress/dist
+.svelte-kit/
+coverage
+build/Release
+
+# Environment files
+.env
+.env.*
+!.env.example
 *.local
 
-# Editor directories and files
+# Editor directories/files
 .vscode/*
 !.vscode/extensions.json
+.vscode-test
 .idea
 .DS_Store
 *.suo
@@ -22,3 +40,28 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Cache / temp files
+.cache
+.parcel-cache
+.temp
+.npm
+.eslintcache
+.stylelintcache
+.nyc_output
+.node_repl_history
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+*.tgz
+report.*.json
